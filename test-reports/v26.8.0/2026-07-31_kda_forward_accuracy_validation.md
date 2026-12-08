@@ -1,4 +1,4 @@
-# v26.8.0 KDA 正向精度与性能测试报告
+# v26.8.0 KDA 正向算子质量测试报告
 
 > **结论：A2、A5 均通过。** A5 `ChunkKdaFwdFinalize` 的满 chunk 融合路径曾使`attn_out` 稳定放大近 2 倍；改为两个独立 FP32 Cube 结果写入 workspace、再由AIV 相加后，A2/A5 的 11 个张量输出全部满足精度标准。
 
