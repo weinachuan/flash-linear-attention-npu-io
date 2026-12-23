@@ -1,7 +1,7 @@
 {
   "storageVersion": 2,
-  "generatedAt": "2026-12-22T22:47:50.777Z",
-  "version": "2026-12-22T13:31:00.736Z",
+  "generatedAt": "2026-12-23T22:38:10.049Z",
+  "version": "2026-12-23T13:08:37.071Z",
   "project": {
     "name": "flash-linear-attention-npu",
     "repository": "https://github.com/flashserve/flash-linear-attention-npu",
