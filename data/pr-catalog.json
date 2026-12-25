@@ -1,9 +1,105 @@
 {
-  "generatedAt": "2026-12-24T21:16:52+08:00",
+  "generatedAt": "2026-12-25T12:44:41+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1052,
+  "total": 1060,
   "items": [
+    {
+      "number": 1769,
+      "title": "fix: 保留 A5 ChunkGatedDeltaRuleFwdH 的 FP32 递推状态并优化矩阵乘",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1769",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T04:11:22Z",
+      "createdAt": "2026-12-25T03:45:36Z",
+      "headRef": "fix/1568-fp32-state",
+      "labels": []
+    },
+    {
+      "number": 1768,
+      "title": "fix: 修复 ChunkKdaFwd 低精标杆溢出及指数模式处理",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1768",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T04:04:01Z",
+      "createdAt": "2026-12-25T03:10:13Z",
+      "headRef": "fix/1559-kda-reference",
+      "labels": []
+    },
+    {
+      "number": 1767,
+      "title": "fix: 修复 ChunkGatedDeltaRuleFwdH 宽尾块的 MTE2 写入顺序",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1767",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T03:57:30Z",
+      "createdAt": "2026-12-25T03:10:06Z",
+      "headRef": "fix/1555-wide-tail",
+      "labels": []
+    },
+    {
+      "number": 1766,
+      "title": "feat(gdn2): add recurrent_gdn2 CATLASS DSL kernel implementation",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1766",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T03:59:32Z",
+      "createdAt": "2026-12-25T02:59:13Z",
+      "headRef": "gdn2",
+      "labels": []
+    },
+    {
+      "number": 1765,
+      "title": "refactor(gdn): 统一 Intra 架构变量命名并将 A5 高 GVA 统一至运行时 G_KEY=0",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1765",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T02:41:58Z",
+      "createdAt": "2026-12-25T02:41:57Z",
+      "headRef": "fix/intra-arch-naming-runtime-g-key",
+      "labels": []
+    },
+    {
+      "number": 1764,
+      "title": "feat(gdn): add fused flash_gdn_grad backward operator for A2/A3",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1764",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T03:50:29Z",
+      "createdAt": "2026-12-25T01:52:20Z",
+      "headRef": "fla_a3_kda_bwd",
+      "labels": []
+    },
+    {
+      "number": 1763,
+      "title": "fix(gdn): 统一 Intra 架构变量命名并明确高 GVA 编码",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1763",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T01:38:37Z",
+      "createdAt": "2026-12-25T01:38:35Z",
+      "headRef": "fla_issue_1648",
+      "labels": []
+    },
+    {
+      "number": 1761,
+      "title": "perf: 为 Ascend950 chunk_kda_fwd_fused 增加多头交错调度与 FP32 常驻状态",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1761",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T03:59:33Z",
+      "createdAt": "2026-12-24T15:37:08Z",
+      "headRef": "perf/kda-fused-h2u1",
+      "labels": []
+    },
     {
       "number": 1756,
       "title": "[BugFix] 修复 GDN static kernel tiling 指针裸读",
@@ -35,7 +131,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T09:50:51Z",
+      "updatedAt": "2026-12-24T15:01:19Z",
       "createdAt": "2026-12-24T07:59:15Z",
       "headRef": "perf_kda_v2_threshold_a3",
       "labels": []
@@ -443,7 +539,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T06:54:06Z",
+      "updatedAt": "2026-12-25T04:18:27Z",
       "createdAt": "2026-12-14T02:46:02Z",
       "headRef": "codex/kda-finalize-band-balance-1312",
       "labels": []
@@ -659,7 +755,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T09:56:36Z",
+      "updatedAt": "2026-12-24T13:35:01Z",
       "createdAt": "2026-12-08T03:30:13Z",
       "headRef": "mfu/kda-tile304-ws-r5",
       "labels": []
@@ -721,7 +817,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-09T04:36:35Z",
+      "updatedAt": "2026-12-25T01:50:26Z",
       "createdAt": "2026-12-07T01:35:16Z",
       "headRef": "backport/zzy1205-v26.11.0-20261207",
       "labels": []
@@ -853,7 +949,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-01T13:55:06Z",
+      "updatedAt": "2026-12-24T13:50:37Z",
       "createdAt": "2026-12-01T13:54:54Z",
       "headRef": "perf/gdn-a2-small-dense-fused",
       "labels": []
@@ -1081,7 +1177,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-24T22:55:38Z",
+      "updatedAt": "2026-12-24T23:45:26Z",
       "createdAt": "2026-11-24T22:55:26Z",
       "headRef": "feat/gdn-a6-main-v2",
       "labels": []
@@ -1133,21 +1229,6 @@
       "createdAt": "2026-11-23T09:10:14Z",
       "headRef": "codex/chunk-local-cumsum-dtype",
       "labels": []
-    },
-    {
-      "number": 1348,
-      "title": "[WIP][暂不合入] feat:chunk_kda_fwd 支持 QKV 尾轴非连续输入（BSND/BNSD）",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1348",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-24T03:02:02Z",
-      "createdAt": "2026-11-21T08:44:10Z",
-      "headRef": "feat/853-chunk-kda-fwd-strided-qkv",
-      "labels": [
-        "enhancement",
-        "op:chunk_kda_fwd"
-      ]
     },
     {
       "number": 1341,
@@ -2236,7 +2317,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-10-22T10:42:57Z",
+      "updatedAt": "2026-12-25T01:47:09Z",
       "createdAt": "2026-10-22T06:54:36Z",
       "headRef": "feat/experimental-build",
       "labels": []
@@ -2848,7 +2929,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-10T06:54:45Z",
+      "updatedAt": "2026-12-24T17:49:03Z",
       "createdAt": "2026-09-09T07:10:43Z",
       "headRef": "feat/fla-npu-thin-launcher-390",
       "labels": []
@@ -2944,7 +3025,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-08-29T01:33:13Z",
+      "updatedAt": "2026-12-24T13:48:22Z",
       "createdAt": "2026-08-29T00:06:41Z",
       "headRef": "fix/dqkwg-a5-regbase-precision",
       "labels": []
@@ -3472,7 +3553,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-09T07:17:42Z",
+      "updatedAt": "2026-12-24T15:46:34Z",
       "createdAt": "2026-07-09T07:07:26Z",
       "headRef": "gdn_op",
       "labels": []
@@ -3508,7 +3589,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-08T09:29:01Z",
+      "updatedAt": "2026-12-24T19:46:29Z",
       "createdAt": "2026-07-08T06:03:30Z",
       "headRef": "codex/kda-stage-dependency-precision-fix",
       "labels": []
@@ -3568,7 +3649,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-03T09:35:22Z",
+      "updatedAt": "2026-12-24T15:50:53Z",
       "createdAt": "2026-07-03T09:35:11Z",
       "headRef": "0703-26.6.0-dqkwg-deep",
       "labels": []
@@ -3643,6 +3724,18 @@
       "updatedAt": "2026-06-30T20:39:09Z",
       "createdAt": "2026-06-03T07:10:32Z",
       "headRef": "github-cherry-zhang-e-old-dqkwg",
+      "labels": []
+    },
+    {
+      "number": 1760,
+      "title": "ci: 将 Daily 定时构建调整到北京时间 02:00",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1760",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-24T17:05:35Z",
+      "updatedAt": "2026-12-24T17:05:35Z",
+      "createdAt": "2026-12-24T13:19:22Z",
+      "headRef": "ci/daily-0200-b93d175d",
       "labels": []
     },
     {
